@@ -1,0 +1,5 @@
+cpu,vnni,logical_cpus,page,hw,words,precision,rec,window,threads,runs,load_s,p50_s,p95_s,mean_s,peak_rss_mb,gate_pass
+13th Gen Intel(R) Core(TM) i7-13700HX,not detected,24,samples\typical_invoice.png,2200x1700,222,fp32,crnn_mobilenet_v3_large 2cf89289 det 3b948744,contended,default,12,0.095,0.827,0.8923,0.8339,830.1,True
+13th Gen Intel(R) Core(TM) i7-13700HX,not detected,24,samples\typical_invoice.png,2200x1700,222,fp32,crnn_mobilenet_v3_large 2cf89289 det 3b948744,contended,8,12,0.092,1.0,1.1555,0.9872,827.8,False
+13th Gen Intel(R) Core(TM) i7-13700HX,not detected,24,samples\typical_invoice.png,2200x1700,222,fp32,crnn_mobilenet_v3_large 2cf89289 det 3b948744,contended,4,12,0.089,0.9971,1.0781,1.0079,826.8,False
+13th Gen Intel(R) Core(TM) i7-13700HX,not detected,24,samples\typical_invoice.png,2200x1700,222,fp32,crnn_mobilenet_v3_large 2cf89289 det 3b948744,contended,16,12,0.102,0.9565,1.0577,0.9691,829.3,False

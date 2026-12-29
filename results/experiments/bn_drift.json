@@ -1,0 +1,21 @@
+{
+  "run": "s2_mbv3_s0",
+  "bn_tensors": 92,
+  "bn_mean_abs_drift": 2.1297051906585693,
+  "pretrained_cer": 0.03169734151329243,
+  "finetuned_cer": 0.03374233128834356,
+  "finetuned_pretrained_bn_cer": 0.02965235173824131,
+  "pretrained_acc_ci": 0.9375,
+  "finetuned_acc_ci": 0.94,
+  "finetuned_pretrained_bn_acc_ci": 0.95,
+  "finetuned_minus_pretrained_cer": [
+    0.0020449897750511245,
+    -0.0036215017497788185,
+    0.007704259220842564
+  ],
+  "finetuned_pretrained_bn_minus_pretrained_cer": [
+    -0.0020449897750511245,
+    -0.007828912224663004,
+    0.0032021801858468316
+  ]
+}

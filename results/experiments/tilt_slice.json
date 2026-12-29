@@ -1,0 +1,366 @@
+{
+  "question": "How does the shipped model read tilted and curved words?",
+  "engine_fingerprint": "492dfba544ed29e8d0089338d46cbe54d2b7d0a3e2a7f6376908bae8b85378a5",
+  "predictions": "test_onnx_rec_2cf89289_preds.jsonl",
+  "scoring": "case-insensitive, letters and digits only (the headline accuracy)",
+  "words": 3000,
+  "accuracy": 0.8237,
+  "groups": [
+    {
+      "group": "1-2 letters, no angle",
+      "words": 434,
+      "accuracy": 0.9194
+    },
+    {
+      "group": "curved: a letter at least half a letter-height off the line",
+      "words": 74,
+      "accuracy": 0.1351
+    },
+    {
+      "group": "straight, tilt under 5 degrees",
+      "words": 2012,
+      "accuracy": 0.8574
+    },
+    {
+      "group": "straight, tilt 5-15 degrees",
+      "words": 380,
+      "accuracy": 0.8
+    },
+    {
+      "group": "straight, tilt 15-30 degrees",
+      "words": 65,
+      "accuracy": 0.4923
+    },
+    {
+      "group": "straight, tilt 30 degrees or more",
+      "words": 35,
+      "accuracy": 0.0286
+    }
+  ],
+  "tilted_15_or_more_or_curved": {
+    "words": 174,
+    "errors": 131,
+    "all_errors": 529,
+    "accuracy_if_all_read_right": 0.8673
+  },
+  "rotation_probe": {
+    "degrees": "counter-clockwise; 0 = as given",
+    "tau": 0.9,
+    "images": {
+      "2020_1": [
+        {
+          "angle": -90,
+          "reads": [
+            [
+              "-",
+              0.164
+            ],
+            [
+              "-",
+              0.147
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": -75,
+          "reads": [
+            [
+              "TA",
+              0.164
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": -60,
+          "reads": [
+            [
+              "L4",
+              0.507
+            ],
+            [
+              "A",
+              0.247
+            ],
+            [
+              "6",
+              0.913
+            ]
+          ],
+          "json": [
+            "6"
+          ]
+        },
+        {
+          "angle": -45,
+          "reads": [
+            [
+              "THE",
+              0.591
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": -30,
+          "reads": [
+            [
+              "SHE",
+              0.434
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": -15,
+          "reads": [
+            [
+              "-",
+              0.398
+            ],
+            [
+              "HE",
+              0.624
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 0,
+          "reads": [
+            [
+              "5",
+              0.348
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 15,
+          "reads": [
+            [
+              "&",
+              0.537
+            ],
+            [
+              "2",
+              0.13
+            ],
+            [
+              "-",
+              0.531
+            ],
+            [
+              "a",
+              0.46
+            ],
+            [
+              "-",
+              0.688
+            ],
+            [
+              "-",
+              0.977
+            ],
+            [
+              "-",
+              0.286
+            ]
+          ],
+          "json": [
+            "-"
+          ]
+        },
+        {
+          "angle": 30,
+          "reads": [
+            [
+              "S",
+              0.827
+            ],
+            [
+              "S",
+              0.496
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 45,
+          "reads": [
+            [
+              "E",
+              0.434
+            ],
+            [
+              "a",
+              0.436
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 60,
+          "reads": [
+            [
+              "e",
+              0.442
+            ],
+            [
+              "E",
+              0.353
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 75,
+          "reads": [
+            [
+              "E",
+              0.273
+            ],
+            [
+              "a",
+              0.53
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 90,
+          "reads": [
+            [
+              "a",
+              0.542
+            ]
+          ],
+          "json": []
+        }
+      ],
+      "2523_9": [
+        {
+          "angle": -90,
+          "reads": [],
+          "json": []
+        },
+        {
+          "angle": -75,
+          "reads": [
+            [
+              "S",
+              0.418
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": -60,
+          "reads": [
+            [
+              "-",
+              0.26
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": -45,
+          "reads": [
+            [
+              "-",
+              0.473
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": -30,
+          "reads": [
+            [
+              "E",
+              0.401
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": -15,
+          "reads": [],
+          "json": []
+        },
+        {
+          "angle": 0,
+          "reads": [],
+          "json": []
+        },
+        {
+          "angle": 15,
+          "reads": [
+            [
+              "g",
+              0.713
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 30,
+          "reads": [
+            [
+              "TUE",
+              0.302
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 45,
+          "reads": [
+            [
+              "THE",
+              0.964
+            ]
+          ],
+          "json": [
+            "THE"
+          ]
+        },
+        {
+          "angle": 60,
+          "reads": [
+            [
+              "THE",
+              0.852
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 75,
+          "reads": [
+            [
+              "-",
+              0.805
+            ],
+            [
+              "\u00e0",
+              0.849
+            ],
+            [
+              "-",
+              0.491
+            ]
+          ],
+          "json": []
+        },
+        {
+          "angle": 90,
+          "reads": [],
+          "json": []
+        }
+      ]
+    }
+  }
+}

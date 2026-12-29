@@ -1,0 +1,55 @@
+{
+ "question": "INT8 failed its gates (rec agreement 96.3%, det boxes kept at IoU 0.9 47.5%): is one part of the graph to blame?",
+ "method": "one variable at a time; same calibration set as training/quantize.py (300 crops, 40 pages; MinMax, S8S8 QDQ, per-channel); detector: share of FP32 boxes with an INT8 box at IoU >= 0.9 on 30 CORD dev pages; recognizer: identical greedy reads on 1,000 held-out synthetic + 2,088 CORD dev crops; contended machine (accuracy only, no timing)",
+ "variants": {
+  "det_all": {
+   "excluded_nodes": 0,
+   "iou90": 0.5119,
+   "boxes_fp32": 922,
+   "boxes_int8": 749,
+   "mb": 4.4
+  },
+  "det_conv_only": {
+   "excluded_nodes": 0,
+   "iou90": 0.3937,
+   "boxes_fp32": 922,
+   "boxes_int8": 837,
+   "mb": 4.4
+  },
+  "det_all_but_head": {
+   "excluded_nodes": 5,
+   "iou90": 0.5087,
+   "boxes_fp32": 922,
+   "boxes_int8": 737,
+   "mb": 4.8
+  },
+  "det_conv_no_head": {
+   "excluded_nodes": 5,
+   "iou90": 0.4078,
+   "boxes_fp32": 922,
+   "boxes_int8": 765,
+   "mb": 4.8
+  },
+  "rec_conv_mm": {
+   "excluded_nodes": 0,
+   "agree": 0.9576,
+   "n": 3088,
+   "mb": 9.1
+  },
+  "rec_conv_only": {
+   "excluded_nodes": 0,
+   "agree": 0.9602,
+   "n": 3088,
+   "mb": 9.2
+  },
+  "rec_no_linear": {
+   "excluded_nodes": 2,
+   "agree": 0.9602,
+   "n": 3088,
+   "mb": 9.2
+  }
+ },
+ "finding": "Keeping the DBNet head (prob_head, 5 nodes) in FP32 does not help (51.2% -> 50.9%); quantizing Conv only is worse (39.4%). Recognizer variants all sit at 95.8-96.0%. The loss is spread through the MobileNetV3 backbone, not one node.",
+ "not_tried": "quantization-aware training (a training run per model); histogram (percentile/entropy) calibration, which keeps every detector activation of every page in memory (several GB at 1024x1024)",
+ "decision": "INT8 fails its gates: only FP32 ships (plan \u00a74: INT8 is opt-in and bundled only if every gate passes)"
+}

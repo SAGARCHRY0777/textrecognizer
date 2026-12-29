@@ -1,0 +1,19 @@
+ocr_engine: third-party notices
+
+This package includes material derived from docTR (https://github.com/mindee/doctr),
+Copyright (C) 2021-2026, Mindee, licensed under the Apache License 2.0
+(full text in LICENSE-docTR next to this file):
+
+- models/det.onnx: exported from docTR's pretrained `db_mobilenet_v3_large` weights.
+- models/rec.onnx: exported from docTR's pretrained `crnn_mobilenet_v3_large` weights, unchanged
+  (models fine-tuned on IIIT-5K were trained and measured but not shipped; see docs/DATA_CARD.md).
+- detector.py: DB post-processing (threshold, contours, box score, unclip) reimplemented
+  following docTR's `differentiable_binarization` algorithm and OnnxTR's port of it,
+  OnnxTR (https://github.com/felixdittrich92/OnnxTR), Copyright (C) 2021-2026, Mindee | Felix Dittrich,
+  licensed under the Apache License 2.0 (same licence text as LICENSE-docTR).
+- preprocess.py: resize/pad and normalisation constants matching docTR's PreProcessor.
+- training/train.py (training code, not part of this package): forked from docTR
+  v1.2.0 references/recognition/train.py, Apache-2.0 header kept; changes listed in its docstring.
+
+Changes: weights were exported to ONNX with input metadata (mean, std, padding, vocab);
+post-processing was rewritten in NumPy/OpenCV for axis-aligned boxes only.

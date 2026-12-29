@@ -1,0 +1,254 @@
+[
+  {
+    "word": "INVOICE",
+    "bounding_box": [
+      57,
+      62,
+      92,
+      243
+    ]
+  },
+  {
+    "word": "No.",
+    "bounding_box": [
+      53,
+      254,
+      95,
+      329
+    ]
+  },
+  {
+    "word": "2026-0457",
+    "bounding_box": [
+      57,
+      339,
+      91,
+      597
+    ]
+  },
+  {
+    "word": "Date:",
+    "bounding_box": [
+      167,
+      59,
+      194,
+      136
+    ]
+  },
+  {
+    "word": "23/12/2026",
+    "bounding_box": [
+      167,
+      142,
+      194,
+      323
+    ]
+  },
+  {
+    "word": "Bill",
+    "bounding_box": [
+      267,
+      60,
+      292,
+      105
+    ]
+  },
+  {
+    "word": "to:",
+    "bounding_box": [
+      266,
+      106,
+      295,
+      152
+    ]
+  },
+  {
+    "word": "Acme",
+    "bounding_box": [
+      268,
+      154,
+      291,
+      234
+    ]
+  },
+  {
+    "word": "Traders",
+    "bounding_box": [
+      269,
+      240,
+      291,
+      349
+    ]
+  },
+  {
+    "word": "Pvt",
+    "bounding_box": [
+      268,
+      355,
+      292,
+      406
+    ]
+  },
+  {
+    "word": "Ltd",
+    "bounding_box": [
+      266,
+      408,
+      293,
+      458
+    ]
+  },
+  {
+    "word": "Item",
+    "bounding_box": [
+      370,
+      59,
+      393,
+      119
+    ]
+  },
+  {
+    "word": "Qty",
+    "bounding_box": [
+      367,
+      188,
+      398,
+      238
+    ]
+  },
+  {
+    "word": "Price",
+    "bounding_box": [
+      367,
+      256,
+      394,
+      325
+    ]
+  },
+  {
+    "word": "Amount",
+    "bounding_box": [
+      370,
+      345,
+      392,
+      447
+    ]
+  },
+  {
+    "word": "Paper",
+    "bounding_box": [
+      469,
+      60,
+      497,
+      136
+    ]
+  },
+  {
+    "word": "A4",
+    "bounding_box": [
+      468,
+      137,
+      494,
+      176
+    ]
+  },
+  {
+    "word": "10",
+    "bounding_box": [
+      468,
+      220,
+      494,
+      258
+    ]
+  },
+  {
+    "word": "250.00",
+    "bounding_box": [
+      471,
+      285,
+      493,
+      379
+    ]
+  },
+  {
+    "word": "2500.00",
+    "bounding_box": [
+      471,
+      397,
+      493,
+      506
+    ]
+  },
+  {
+    "word": "Toner",
+    "bounding_box": [
+      570,
+      58,
+      592,
+      134
+    ]
+  },
+  {
+    "word": "black",
+    "bounding_box": [
+      569,
+      137,
+      592,
+      206
+    ]
+  },
+  {
+    "word": "2",
+    "bounding_box": [
+      569,
+      237,
+      595,
+      259
+    ]
+  },
+  {
+    "word": "1800.00",
+    "bounding_box": [
+      570,
+      281,
+      592,
+      391
+    ]
+  },
+  {
+    "word": "3600.00",
+    "bounding_box": [
+      570,
+      407,
+      592,
+      517
+    ]
+  },
+  {
+    "word": "PAIDI",
+    "bounding_box": [
+      690,
+      380,
+      729,
+      504
+    ]
+  },
+  {
+    "word": "IN",
+    "bounding_box": [
+      691,
+      495,
+      726,
+      552
+    ]
+  },
+  {
+    "word": "FULL",
+    "bounding_box": [
+      691,
+      560,
+      727,
+      681
+    ]
+  }
+]

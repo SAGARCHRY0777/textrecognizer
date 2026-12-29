@@ -1,0 +1,40 @@
+# textrecognizer: FULL environment (engine + API + training + evaluation + dev), pinned.
+# Built and tested on Python 3.12 (the package allows 3.12-3.14; these pins were tested on 3.12 only).
+#
+#   uv venv --python 3.12 .venv
+#   uv pip install -r requirements.txt
+#   uv pip install --no-deps -e .
+#
+# Lean runtime only (CLI + API, no torch): `pip install .` (deps from pyproject.toml).
+# GPU training on RTX 50xx (sm_120) needs the CUDA 12.8 torch build: add
+#   --extra-index-url https://download.pytorch.org/whl/cu128
+
+# --- core engine (ocr_engine) ---
+numpy==2.5.5
+onnxruntime==1.32.0
+# GUI build here because python-doctr depends on it; the lean path uses -headless.
+# Never install both variants in one environment.
+opencv-python==5.1.0.95
+
+# --- API (textrecognizer.api) ---
+fastapi==0.168.4
+uvicorn==0.58.0
+python-multipart==0.0.37
+
+# --- training / evaluation / export (training/) ---
+torch==2.11.0
+torchvision==0.26.0
+python-doctr==1.2.0
+onnx==1.24.0
+rapidfuzz==3.14.7
+scikit-learn==1.10.0
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==13.0.0  # images in scripts/make_examples.py, scripts/make_doc_figures.py, training/synth.py
+pyarrow==27.0.0  # reads the CORD-v2 parquet files (training/cord.py)
+
+# --- dev / tests ---
+pytest==9.2.0
+httpx==0.29.0
+psutil==7.2.2
+ruff==0.17.8

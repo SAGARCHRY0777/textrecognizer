@@ -1,0 +1,20 @@
+{
+  "rule": "native, then up to x2 (gain=min(2,1024/h,1024/w), skipped below 1.2) if median box h<14 or no box",
+  "iiit_val_n": 400,
+  "iiit_val_ci_exact": 0.855,
+  "iiit_val_strict_exact": 0.745,
+  "small_page_recall": {
+    "thumb 400x300 fs0.22": 0.876,
+    "thumb 400x300 fs0.25 jpeg50": 0.888,
+    "banner 14x420 fs0.3": 1.0,
+    "banner 12x330 fs0.25": 1.0,
+    "800x600 fs0.33 jpeg35 blur0.6": 0.973,
+    "snippet 300x120 fs0.4": 1.0
+  },
+  "small_page_mean": 0.956,
+  "big_page_words": {
+    "invoice": 28,
+    "dense": 648
+  },
+  "seconds": 215.3
+}

@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""`./textrecognizer image.png` from the project folder, without installing the package.
+
+Same as the installed `textrecognizer` command. Needs the dependencies:
+`pip install -r requirements.txt` (or `pip install .`, which also installs the command).
+"""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+from textrecognizer.cli import main  # noqa: E402
+
+sys.exit(main())

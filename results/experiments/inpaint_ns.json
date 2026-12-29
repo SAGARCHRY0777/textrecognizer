@@ -1,0 +1,16 @@
+{
+  "question": "Why does a redacted banner keep a faint ghost of its text, and what does the fill cost?",
+  "method": "OCREngine.process on 3 pages, 3 timed runs each after 1 warm-up, Ollama running (relative numbers); ghost = max over words of the 95th percentile, over that word's original glyph pixels, of sum |dBGR| to the word's local background (tests/test_engine.py::_ghost_p95)",
+  "before": "cv2.INPAINT_TELEA, each box masked and filled on its own",
+  "after": "cv2.INPAINT_NS, every box masked first from the untouched page, then each box's region filled",
+  "pages": {
+    "synthetic_invoice.png": {"inpaint_ms": [65, 46], "ghost_worst_word_p95": [9.75, 0.0]},
+    "typical_invoice.png": {"inpaint_ms": [268, 218], "ghost_worst_word_p95": [107.1, 0.0]},
+    "dense synthetic page (benchmark.synthetic_page)": {"inpaint_ms": [1131, 726], "ghost_worst_word_p95": [0.0, 0.0]}
+  },
+  "also_tried": {
+    "mask dilated +2/+4 px (TELEA)": "banner ghost unchanged or worse (9.7, 30.7): the pixels around the mask were already pure background",
+    "masked pixels pre-filled with the background median, then TELEA": "banner unchanged (9.1)",
+    "shared mask with TELEA": "dense-page ghost gone, banner ghost stays (10.0)"
+  }
+}

@@ -1,0 +1,10 @@
+.venv
+.git
+data
+audit
+runs
+results
+training
+docs/private
+**/__pycache__
+*.zip

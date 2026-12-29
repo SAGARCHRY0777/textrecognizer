@@ -1,0 +1,24 @@
+{
+  "invoice@0.3/0.1": {
+    "ours": 28,
+    "doctr": 28,
+    "matched_iou95": 1.0
+  },
+  "invoice@0.2/0.05": {
+    "ours": 29,
+    "doctr": 29,
+    "matched_iou95": 1.0
+  },
+  "dense@0.3/0.1": {
+    "ours": 648,
+    "doctr": 648,
+    "matched_iou95": 1.0
+  },
+  "dense@0.2/0.05": {
+    "ours": 648,
+    "doctr": 648,
+    "matched_iou95": 1.0
+  },
+  "min_matched_iou95": 1.0,
+  "before_fix_matched_iou95": 0.71
+}

@@ -1,0 +1,135 @@
+{
+  "rule": "plan \u00a79.1 (beat own pretrained, paired 95% CI excludes 0; punctuation recall drop \u22642 pt) then \u00a74 among eligible runs (vgg16 only if it beats the mobilenet seed mean by more than the seed range, CI excludes 0)",
+  "candidates": {
+    "s2_mbv3_s0_fbn_rp": "20c8414423f14bfd840dfcad235835c93d3ac4cc88ff019e3c214b425ca326ca",
+    "s2_mbv3_s1": "93fba3a0794ab42d9f10f2a1be89bdd968b0d8240ce30da3c181d09274b80ef8",
+    "s2_mbv3_s2": "ee1ff0f34f0e0f350b5681e7f782bbba7a774069fe64d3747aeb71c6277ccc3a",
+    "s2_vgg16_s0": "1524cf97359d96047398c5da3d98895eb6edfbf763535f7f5f81ba18af015a32"
+  },
+  "bias": "val also chose the recipe and each checkpoint: CIs are optimistic, so a fail is safe and a pass needs confirming",
+  "data": "IIIT-5K val, 400 crops, engine path (ONNX); punctuation on cord_dev (2088 crops)",
+  "models": {
+    "pretrained_crnn_mobilenet_v3_large": {
+      "arch": "crnn_mobilenet_v3_large",
+      "trained": false,
+      "onnx": "data/models/rec_pretrained.onnx",
+      "sha256": "2cf89289c9d41e3fdba49295529299d72006438a014eb90b33e61ce1c9d09c63",
+      "val_cer": 0.026584867075664622,
+      "val_acc_ci": 0.9425,
+      "val_seconds_cpu": 0.6,
+      "val_edits_wide": 8,
+      "val_edits_rest": 44,
+      "cord_dev_punct_recall": 0.9292803970223326,
+      "cord_dev_punct_precision": 0.9565772669220945
+    },
+    "pretrained_crnn_vgg16_bn": {
+      "arch": "crnn_vgg16_bn",
+      "trained": false,
+      "onnx": "data/models/pretrained_crnn_vgg16_bn/rec.onnx",
+      "sha256": "d564ac301ad37a2f783f93b221e113f77924f08a9cf5362ccbb4db3486d68c97",
+      "val_cer": 0.013803680981595092,
+      "val_acc_ci": 0.96,
+      "val_seconds_cpu": 3.21,
+      "val_edits_wide": 0,
+      "val_edits_rest": 27,
+      "cord_dev_punct_recall": 0.9454094292803971,
+      "cord_dev_punct_precision": 0.9670050761421319
+    },
+    "s2_mbv3_s0_fbn_rp": {
+      "arch": "crnn_mobilenet_v3_large",
+      "trained": true,
+      "onnx": "data/models/s2_mbv3_s0_fbn_rp/rec.onnx",
+      "sha256": "40295b8b00d66792acb49bd433941c7fb18f17aae068843f52bc856783d956de",
+      "val_cer": 0.029141104294478526,
+      "val_acc_ci": 0.9425,
+      "val_seconds_cpu": 0.5,
+      "val_edits_wide": 16,
+      "val_edits_rest": 41,
+      "cord_dev_punct_recall": 0.9503722084367245,
+      "cord_dev_punct_precision": 0.964735516372796,
+      "minus_pretrained_cer": [
+        0.002556237218813904,
+        -0.005254879576317122,
+        0.012960108787168821
+      ],
+      "punct_drop_pt": -2.109181141439198,
+      "eligible": false
+    },
+    "s2_mbv3_s1": {
+      "arch": "crnn_mobilenet_v3_large",
+      "trained": true,
+      "onnx": "data/models/s2_mbv3_s1/rec.onnx",
+      "sha256": "2ab0cd117c96039b1720c620d212d23a972910dc7300520aa9a4c7b7ba23d6a0",
+      "val_cer": 0.028118609406952964,
+      "val_acc_ci": 0.9475,
+      "val_seconds_cpu": 0.62,
+      "val_edits_wide": 16,
+      "val_edits_rest": 39,
+      "cord_dev_punct_recall": 0.9454094292803971,
+      "cord_dev_punct_precision": 0.9621212121212122,
+      "minus_pretrained_cer": [
+        0.0015337423312883416,
+        -0.00618883692561197,
+        0.012092591405578728
+      ],
+      "punct_drop_pt": -1.6129032258064502,
+      "eligible": false
+    },
+    "s2_mbv3_s2": {
+      "arch": "crnn_mobilenet_v3_large",
+      "trained": true,
+      "onnx": "data/models/s2_mbv3_s2/rec.onnx",
+      "sha256": "18812f4a7700ee62f5360d4636ae359590635b4bfd74b657fc7051894af76d0b",
+      "val_cer": 0.03374233128834356,
+      "val_acc_ci": 0.94,
+      "val_seconds_cpu": 0.58,
+      "val_edits_wide": 19,
+      "val_edits_rest": 47,
+      "cord_dev_punct_recall": 0.9441687344913151,
+      "cord_dev_punct_precision": 0.9608585858585859,
+      "minus_pretrained_cer": [
+        0.007157464212678936,
+        -0.002689726760308659,
+        0.0205047506652887
+      ],
+      "punct_drop_pt": -1.4888337468982549,
+      "eligible": false
+    },
+    "s2_vgg16_s0": {
+      "arch": "crnn_vgg16_bn",
+      "trained": true,
+      "onnx": "data/models/s2_vgg16_s0/rec.onnx",
+      "sha256": "64fed2f83e68563989d1866cc99b8b0623beda915d7c3b0bb3c6acbf021f2f85",
+      "val_cer": 0.013292433537832311,
+      "val_acc_ci": 0.9675,
+      "val_seconds_cpu": 3.33,
+      "val_edits_wide": 4,
+      "val_edits_rest": 22,
+      "cord_dev_punct_recall": 0.956575682382134,
+      "cord_dev_punct_precision": 0.969811320754717,
+      "minus_pretrained_cer": [
+        -0.0005112474437627811,
+        -0.005170630816959669,
+        0.005102040816326529
+      ],
+      "punct_drop_pt": -1.1166253101736912,
+      "eligible": false
+    }
+  },
+  "rule4": {
+    "mobilenet_seed_mean_cer": 0.03033401499659168,
+    "mobilenet_seed_range": 0.005623721881390594,
+    "vgg16_minus_mobilenet_mean_cer": [
+      -0.01704158145875937,
+      -0.0333848079273156,
+      -0.005205578493625862
+    ],
+    "vgg16_wins": true
+  },
+  "architecture": "crnn_mobilenet_v3_large",
+  "ship": "pretrained_crnn_mobilenet_v3_large",
+  "ship_onnx": "data/models/rec_pretrained.onnx",
+  "ship_sha256": "2cf89289c9d41e3fdba49295529299d72006438a014eb90b33e61ce1c9d09c63",
+  "decision": "fail: ship the pretrained docTR mobilenet; no fine-tuned run beat its own pretrained model with a paired 95% CI excluding 0 and punctuation recall within 2 pt",
+  "shipped_already": true
+}

@@ -1,0 +1,6 @@
+current            joined==GT 0.010  zero-words 96  one-word 28  invoice words 28
+(1.0, 'median')    joined==GT 0.830  zero-words 2  one-word 174  invoice words 28
+(2.0, 'median')    joined==GT 0.795  zero-words 7  one-word 158  invoice words 28
+(1.0, 'black')     joined==GT 0.705  zero-words 15  one-word 159  invoice words 28
+(2.0, 'black')     joined==GT 0.725  zero-words 17  one-word 153  invoice words 28
+cap1+median boxes: 0.825 | whole image always: 0.930 | one box covering >= 30% -> whole: 0.825 | one box covering >= 50% -> whole: 0.825 | one box covering >= 70% -> whole: 0.825 | GT readable after redaction: 3/200

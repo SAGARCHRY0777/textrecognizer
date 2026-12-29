@@ -1,0 +1,9 @@
+{
+  "det_max_abs": 0.00022935867309570312,
+  "rec_max_abs": 0.000553131103515625,
+  "rec_timesteps": 32,
+  "sizes_mb": {
+    "det.onnx": 15.3,
+    "rec.onnx": 17.2
+  }
+}

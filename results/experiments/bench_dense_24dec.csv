@@ -1,0 +1,2 @@
+cpu,vnni,logical_cpus,page,hw,words,precision,threads,runs,load_s,p50_s,p95_s,mean_s,peak_rss_mb,gate_pass
+13th Gen Intel(R) Core(TM) i7-13700HX,not detected,24,synthetic_1700x2200,2200x1700,648,fp32,default,5,0.37,4.4608,4.9308,4.4263,787.8,False

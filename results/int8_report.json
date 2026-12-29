@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-24T12:54:34",
+  "fp32_sha256": {
+    "det": "3b9487448220a95ea4aa72cd4f0b6e410dff20ce96d3b91daf8d8cd44118b413",
+    "rec": "2cf89289c9d41e3fdba49295529299d72006438a014eb90b33e61ce1c9d09c63"
+  },
+  "int8_sha256": {
+    "det": "d7c23d9d6ea431ca586c1f6e448e935d973ac90c68f702ce4e7f6f34b3a9fc70",
+    "rec": "e0441b6c00b4c4b5d360a466db070ff009fe364fe7c13d6dd8e4ead6253e2f56"
+  },
+  "int8_mb": {
+    "det": 4.4,
+    "rec": 9.1
+  },
+  "calibration": {
+    "crops": 300,
+    "pages": 40,
+    "sources": "synth + CORD train crops; synthetic + CORD train pages"
+  },
+  "rec": {
+    "n": 5088,
+    "agree": 0.96187106918239,
+    "sets": {
+      "synth": {
+        "n": 3000,
+        "agree": 0.9683333333333334
+      },
+      "cord_dev": {
+        "n": 2088,
+        "agree": 0.9525862068965517,
+        "fp32_exact": 0.9434865900383141,
+        "int8_exact": 0.9276819923371648
+      }
+    }
+  },
+  "pages": {
+    "pages": 98,
+    "tau": 0.0,
+    "det_boxes_iou90": 0.4745183343691734,
+    "fp32_boxes": 3218,
+    "e2e": {
+      "fp32": {
+        "precision": 0.5862178469355351,
+        "recall": 0.8658536585365854,
+        "f1": 0.6991100170422269
+      },
+      "int8": {
+        "precision": 0.6747078778741048,
+        "recall": 0.8395872420262664,
+        "f1": 0.7481713688610241
+      }
+    },
+    "f1_drop_pt": -4.906135181879723
+  },
+  "gates": {
+    "rec_agreement": 0.99,
+    "min_crops": 5000,
+    "det_boxes_iou90": 0.99,
+    "f1_drop_pt": 0.5
+  },
+  "checks": {
+    "rec_agreement": false,
+    "det_boxes_iou90": false,
+    "f1_drop_pt": true
+  },
+  "pass": false,
+  "seconds": 142
+}

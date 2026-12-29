@@ -1,0 +1,42 @@
+{
+  "invoice (28 words)": {
+    "total_ms": 870.3,
+    "hw": [
+      900,
+      1200
+    ],
+    "stages_ms": {
+      "read: boxes (DB post-process)": 2.7,
+      "read: detector (DBNet ONNX)": 246.5,
+      "read: preprocess (scale)": 0.0,
+      "read: recognizer (CRNN ONNX + CTC)": 43.8,
+      "redact: boxes (DB post-process)": 2.5,
+      "redact: inpaint (TELEA)": 91.0,
+      "verify: boxes (DB post-process)": 2.0,
+      "verify: detector (DBNet ONNX)": 480.7,
+      "verify: preprocess (scale)": 0.0,
+      "verify: recognizer (CRNN ONNX + CTC)": 0.0
+    },
+    "other_ms": 1.1
+  },
+  "dense (648 words)": {
+    "total_ms": 2154.8,
+    "hw": [
+      2200,
+      1700
+    ],
+    "stages_ms": {
+      "read: boxes (DB post-process)": 9.6,
+      "read: detector (DBNet ONNX)": 171.5,
+      "read: preprocess (scale)": 0.0,
+      "read: recognizer (CRNN ONNX + CTC)": 830.9,
+      "redact: boxes (DB post-process)": 9.4,
+      "redact: inpaint (TELEA)": 957.3,
+      "verify: boxes (DB post-process)": 1.7,
+      "verify: detector (DBNet ONNX)": 167.6,
+      "verify: preprocess (scale)": 0.0,
+      "verify: recognizer (CRNN ONNX + CTC)": 0.0
+    },
+    "other_ms": 6.8
+  }
+}

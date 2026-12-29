@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-24T15:23:23",
+ "tesseract": "tesseract v5.4.0.20240606",
+ "psm": 11,
+ "cord_test": {
+  "gt_words": 1914,
+  "tesseract_read": 990,
+  "left": 0,
+  "residual_pct": 0.0,
+  "examples": []
+ },
+ "samples": {
+  "synthetic_invoice.png": {
+   "tesseract_words": 20,
+   "left": []
+  },
+  "typical_invoice.png": {
+   "tesseract_words": 181,
+   "left": []
+  }
+ },
+ "models_sha256": {
+  "det": "3b9487448220a95ea4aa72cd4f0b6e410dff20ce96d3b91daf8d8cd44118b413",
+  "rec": "2cf89289c9d41e3fdba49295529299d72006438a014eb90b33e61ce1c9d09c63"
+ },
+ "engine": "492dfba544ed29e8d0089338d46cbe54d2b7d0a3e2a7f6376908bae8b85378a5",
+ "tau_json_sha256": "9beb40908e78b0d44f1e3d884defc3a92f268c22d9829a3f2dc1922e10f6de03",
+ "seconds": 173
+}

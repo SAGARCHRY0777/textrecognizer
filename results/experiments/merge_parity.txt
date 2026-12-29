@@ -1,0 +1,4 @@
+merge_strings vs docTR (results/experiments/scripts/merge_parity.py), run 24 Dec after audit-3 fixes
+chains differing from docTR: 0/5000
+random pairs (small alphabet, many ties) differing: 0/20000
+before the audit-2 fix: 419/5000 chains differed (auditor measurement)
